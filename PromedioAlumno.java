@@ -10,6 +10,7 @@ public class PromedioAlumno {
 
         System.out.println("Sistema de Promedio de Alumno");
         System.out.println("Programacion Estructurada");
+        System.out.println("Calcula el promedio de los alumnos de redes");
 
         System.out.print("Ingresa la calificacion 1: ");
         cal1 = scanner.nextDouble();
